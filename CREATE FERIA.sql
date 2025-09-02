@@ -1,0 +1,3 @@
+CREATE DATABASE Feria;
+USE Feria;
+
